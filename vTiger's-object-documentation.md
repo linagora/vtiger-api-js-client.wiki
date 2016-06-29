@@ -35,12 +35,12 @@ To manipulate objects via the client first import the class you want, then insta
 ## Configs :
 
 #### Mandatory content :
-    user_name: 'chris_tucker' , //string
-    user_password: 'chris' , //password
-    confirm_password: 'chris' , //password
-    last_name: 'Tucker' , //string
-    roleid: 'H2' , //string
-    email1: 'chris.tucker@dallasmultipass.com' , //email
+    user_name: '' , //string
+    user_password: '' , //password
+    confirm_password: '' , //password
+    last_name: '' , //string
+    roleid: '' , //string
+    email1: '' , //email
 
 #### Optional content :
     is_admin: '' , //boolean
