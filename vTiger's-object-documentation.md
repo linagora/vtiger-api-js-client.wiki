@@ -1,6 +1,6 @@
 Every CRUD operation return a promise with vTiger's anwser or an error.
 
-To manipulate objects via the client first import the class you want, then instantiate it with at least the mandatory content and finally call the right method with your object as argument. See the detailed exemple with Users below.
+To manipulate objects via the client first import the class you want, then instantiate it with at least the Mandatory content and finally call the right method with your object as argument. See the detailed exemple with Users below.
 <br>!! The retrieve, update and delete operation only require the object ID, other fields are optionnal.
 
 <br>
@@ -11,7 +11,7 @@ To manipulate objects via the client first import the class you want, then insta
     class Users{  
         constructor(data){  
             this.type = 'Users';  
-            this.mandatory = {  
+            this.Mandatory = {  
                 create : ['user_name', 'user_password', 'confirm_password', 'last_name', 'roleid', 'email1', 'is_owner']  
             };  
             this.data = data;  
@@ -34,7 +34,7 @@ To manipulate objects via the client first import the class you want, then insta
 
 ## Configs :
 
-#### mandatory content :
+#### Mandatory content :
     user_name: 'chris_tucker' , //string
     user_password: 'chris' , //password
     confirm_password: 'chris' , //password
@@ -42,7 +42,7 @@ To manipulate objects via the client first import the class you want, then insta
     roleid: 'H2' , //string
     email1: 'chris.tucker@dallasmultipass.com' , //email
 
-#### optional content :
+#### Optional content :
     is_admin: '' , //boolean
     first_name: '' , //string
     status: '' , //string
@@ -99,11 +99,11 @@ To manipulate objects via the client first import the class you want, then insta
 
 #Accounts :
 
-#### mandatory content :
+#### Mandatory content :
     accountname: '', //string
     assigned_user_id: '', //owner
 
-#### optional content :
+#### Optional content :
     phone: '', //phone
     website: '', //url
     fax: '', //phone
@@ -140,11 +140,11 @@ To manipulate objects via the client first import the class you want, then insta
 
 #Contacts :
 
-#### mandatory content :
+#### Mandatory content :
     lastname: '', //string
     assigned_user_id: '', //owner
 
-#### optional content :
+#### Optional content :
     salutationtype: '', //string
     firstname: '', //string
     phone: '', //phone
@@ -189,14 +189,14 @@ To manipulate objects via the client first import the class you want, then insta
 
 #Calendar :
 
-#### mandatory content :
+#### Mandatory content :
     subject: '', //string
     assigned_user_id: '', //owner
     date_start: '', //date
     due_date: '', //date
     taskstatus: '', //picklist - Not Started - In Progress - Completed - Pending Input - Deferred - Planned
 
-#### optional content :
+#### Optional content :
     time_start: '', //time
     time_end: '', //time
     parent_id: '', //reference
@@ -219,9 +219,9 @@ To manipulate objects via the client first import the class you want, then insta
 
 #CompanyDetails :
 
-#### no mandatory content for this object
+#### No mandatory content for this object
     
-#### optional content :
+#### Optional content :
     organizationname: '', //string
     address: '', //string
     city: '', //string
