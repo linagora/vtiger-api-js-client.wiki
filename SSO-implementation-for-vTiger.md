@@ -30,6 +30,13 @@ Then to enable disconnection from SSO portal, open modules/Vtiger/views/Header.p
 
 Finally in includes/http/Request.php do the following change to ensure redirection after login in portal :
 
-    //global $site_URL;
-    global $SSO;
-    $site_URL = $SSO ? explode('?', $GLOBALS['SSO_url'])[0] :  $GLOBALS['site_URL'];
+    if (isset($_SERVER['HTTP_REFERER']) && $user) {//Check for user post authentication.
+      global $site_URL;
+      global $SSO;
+      if($SSO){
+        global $SSO_url;
+      }
+      if ((stripos($_SERVER['HTTP_REFERER'], $site_URL) !== 0) && (stripos($_SERVER['HTTP_REFERER'], explode('?', $SSO_url)[0]) !== 0) && ($this->get('module') != 'Install')) {
+        throw new Exception('Illegal request');
+      }
+    }
