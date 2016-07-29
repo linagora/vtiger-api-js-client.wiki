@@ -1,7 +1,7 @@
 Every CRUD operation return a promise with vTiger's anwser or an error.
 
 To manipulate objects via the client first import the class you want, then instantiate it with at least the Mandatory content and finally call the right method with your object as argument. See the detailed exemple with Users below.
-<br>!! The retrieve, update and delete operation only require the object ID, other fields are optionnal.
+<br><strong> The retrieve, update and delete operation only require the object ID, other fields are optionnal.</strong>
 
 <br>
 
@@ -219,10 +219,10 @@ To manipulate objects via the client first import the class you want, then insta
 
 #CompanyDetails :
 
-#### No mandatory content for this object
+#### Mandatory content :
+    organizationname: '' //string
     
 #### Optional content :
-    organizationname: '', //string
     address: '', //string
     city: '', //string
     state: '', //string
