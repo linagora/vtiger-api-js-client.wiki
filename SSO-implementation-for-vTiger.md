@@ -1,4 +1,4 @@
-# SSO implementation for vTiger
+# SSO implementation
 
 ## Params in config.inc.php
 To enable SSO just add ```$SSO = true;``` and provide the auth portal url in ```$SSO_url``` so that vTiger does not block redirection from external server.
