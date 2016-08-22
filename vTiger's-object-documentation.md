@@ -1,6 +1,42 @@
 Every CRUD operation return a promise with vTiger's anwser or an error.
 
 To manipulate objects via the client first import the class you want, then instantiate it with at least the Mandatory content and finally call the right method with your object as argument. See the detailed exemple with Users below.
+
+###List of all vTiger's object  avaible by default through the API:
+        'Campaigns',
+        'Vendors',
+        'Faq',
+        'PurchaseOrder',
+        'SalesOrder',
+        'Invoice',
+        'PriceBooks',
+        'Calendar',
+        'Leads',
+        'Accounts',
+        'Contacts',
+        'Potentials',
+        'Products',
+        'Documents',
+        'Emails',
+        'HelpDesk',
+        'Events',
+        'Users',
+        'Services',
+        'ServiceContracts',
+        'PBXManager',
+        'ModComments',
+        'Assets',
+        'ProjectMilestone',
+        'ProjectTask',
+        'Project',
+        'Groups',
+        'Currency',
+        'DocumentFolders',
+        'CompanyDetails',
+        'LineItem',
+        'Tax',
+        'ProductTaxes'
+
 <br><strong> The retrieve, update and delete operation only require the object ID, other fields are optionnal.</strong>
 
 <br>
